@@ -12,12 +12,12 @@ importers:
         specifier: ^13.10.0
         version: 13.10.0
       firebase-functions:
-        specifier: ^7.4.0
-        version: 7.4.0(firebase-admin@13.10.0)
+        specifier: ^7.4.1
+        version: 7.4.1(firebase-admin@13.10.0)
     devDependencies:
       firebase-functions-test:
         specifier: ^4.0.0
-        version: 4.0.0(firebase-admin@13.10.0)(firebase-functions@7.4.0(firebase-admin@13.10.0))(jest@30.5.2(@types/node@26.6.12))
+        version: 4.0.0(firebase-admin@13.10.0)(firebase-functions@7.4.1(firebase-admin@13.10.0))(jest@30.5.2(@types/node@26.6.12))
 
 packages:
 
@@ -569,12 +569,6 @@ packages:
 
   '@types/node@26.6.12':
     resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
-
-  '@types/node@26.6.4':
-    resolution: {integrity: sha512-ldVPDCzj7fsaGZrLB0NuHuTvJcsNasysBAqMolr/cgxrLd1xbqxIr3XJiPnHHJUCxj5sNF1vnRj9aWnrVh5Jcg==}
-
-  '@types/node@26.6.5':
-    resolution: {integrity: sha512-uMzsv9stDdofIZBx4UGh4Z9ZgXnGC9seRDscilBcTHAeOFk67MZg/k9bWVfO+bk4qZmG+l52hRnLwUiH2LnJTg==}
 
   '@types/qs@6.15.1':
     resolution: {integrity: sha512-GZHUBZR9hckSUhrxmp1nG6NwdpM9fCunJwyThLW1X3AyHgd9IlHb6VANpQQqDr2o/qQp6McZ3y/IA2rVzKzSbw==}
@@ -1143,8 +1137,8 @@ packages:
       jest:
         optional: true
 
-  firebase-functions@7.4.0:
-    resolution: {integrity: sha512-jR+c16q1E07dPVqU/sdbIEVEQJYSxjY6BFI+QR5/AvrnII8C6UkJv6fR8LJ+GKmcGUBe7SjO/MnEWLAeOiHWMw==}
+  firebase-functions@7.4.1:
+    resolution: {integrity: sha512-WHe78ZxPHBxxGZ2X9Q8F2G9BVGtnfiGPXe5uas3XQBWpcRp7hGS0KceGYnoXn0Um2aqX1PLXOIy/XWOMlCyG0g==}
     engines: {node: '>=18.0.0'}
     hasBin: true
     peerDependencies:
@@ -2859,22 +2853,22 @@ snapshots:
   '@types/body-parser@1.19.6':
     dependencies:
       '@types/connect': 3.4.38
-      '@types/node': 26.6.4
+      '@types/node': 26.6.12
 
   '@types/caseless@0.12.5':
     optional: true
 
   '@types/connect@3.4.38':
     dependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.12
 
   '@types/cors@2.8.19':
     dependencies:
-      '@types/node': 26.6.4
+      '@types/node': 26.6.12
 
   '@types/express-serve-static-core@5.1.3':
     dependencies:
-      '@types/node': 26.6.4
+      '@types/node': 26.6.12
       '@types/qs': 6.15.1
       '@types/range-parser': 1.2.7
       '@types/send': 1.2.1
@@ -2903,7 +2897,7 @@ snapshots:
   '@types/jsonwebtoken@9.0.10':
     dependencies:
       '@types/ms': 2.1.0
-      '@types/node': 26.6.5
+      '@types/node': 26.6.12
 
   '@types/lodash@4.17.28': {}
 
@@ -2915,15 +2909,6 @@ snapshots:
   '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
-    optional: true
-
-  '@types/node@26.6.4':
-    dependencies:
-      undici-types: 8.9.0
-
-  '@types/node@26.6.5':
-    dependencies:
-      undici-types: 8.9.0
 
   '@types/qs@6.15.1': {}
 
@@ -2932,19 +2917,19 @@ snapshots:
   '@types/request@2.48.13':
     dependencies:
       '@types/caseless': 0.12.5
-      '@types/node': 26.6.5
+      '@types/node': 26.6.12
       '@types/tough-cookie': 4.0.5
       form-data: 2.5.6
     optional: true
 
   '@types/send@1.2.1':
     dependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.12
 
   '@types/serve-static@2.2.0':
     dependencies:
       '@types/http-errors': 2.0.5
-      '@types/node': 26.6.4
+      '@types/node': 26.6.12
 
   '@types/stack-utils@2.0.3':
     optional: true
@@ -3536,17 +3521,17 @@ snapshots:
       - encoding
       - supports-color
 
-  firebase-functions-test@4.0.0(firebase-admin@13.10.0)(firebase-functions@7.4.0(firebase-admin@13.10.0))(jest@30.5.2(@types/node@26.6.12)):
+  firebase-functions-test@4.0.0(firebase-admin@13.10.0)(firebase-functions@7.4.1(firebase-admin@13.10.0))(jest@30.5.2(@types/node@26.6.12)):
     dependencies:
       '@types/lodash': 4.17.28
       firebase-admin: 13.10.0
-      firebase-functions: 7.4.0(firebase-admin@13.10.0)
+      firebase-functions: 7.4.1(firebase-admin@13.10.0)
       lodash: 4.18.1
       ts-deepmerge: 8.0.0
     optionalDependencies:
       jest: 30.5.2(@types/node@26.6.12)
 
-  firebase-functions@7.4.0(firebase-admin@13.10.0):
+  firebase-functions@7.4.1(firebase-admin@13.10.0):
     dependencies:
       '@types/cors': 2.8.19
       '@types/express': 5.0.6
@@ -4528,7 +4513,7 @@ snapshots:
       '@protobufjs/path': 1.1.2
       '@protobufjs/pool': 1.1.0
       '@protobufjs/utf8': 1.1.2
-      '@types/node': 26.6.4
+      '@types/node': 26.6.12
       long: 5.3.2
 
   proxy-addr@2.0.8:
